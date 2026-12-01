@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Forma 3D</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_gallery">Galeri</string>
+    <string name="studio_subtitle">Cloud AI Photorealistic 3D Renderer</string>
+    <string name="upload_base_image">Unggah Gambar Dasar</string>
+    <string name="change_base_image">Ganti Gambar</string>
+    <string name="sample_scenes_title">Atau coba model 3D contoh:</string>
+    <string name="analyze_scene_button">Analisis AI</string>
+    <string name="analyzing_scene">Menganalisis geometri…</string>
+    <string name="render_action_button">Render Fotorealistis</string>
+    <string name="rendering_in_progress">Memproses Render Cloud…</string>
+    <string name="render_retry">Coba Render Lagi</string>
+    <string name="label_before">DASAR 3D</string>
+    <string name="label_after">FOTOREALISTIS</string>
+    <string name="save_to_gallery">Simpan</string>
+    <string name="share_render">Bagikan</string>
+    <string name="fullscreen_inspect">Perbesar</string>
+    <string name="gallery_empty_title">Belum Ada Hasil Render</string>
+    <string name="gallery_empty_subtitle">Unggah gambar dasar 3D, sketsa, atau model clay di tab Studio lalu jalankan render cloud fotorealistis.</string>
+    <string name="go_to_studio">Buka Studio</string>
+    <string name="delete_render">Hapus</string>
+    <string name="reuse_settings">Pakai Pengaturan</string>
+</resources>

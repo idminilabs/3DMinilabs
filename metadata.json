@@ -1,0 +1,6 @@
+{
+  "name": "Forma 3D",
+  "description": "Aplikasi rendering gambar 3D berbasis cloud AI untuk mengubah gambar dasar menjadi visual fotorealistis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
